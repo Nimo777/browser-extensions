@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+
+  <title>Frontend Mentor | Browser extensions manager UI</title>
+
+
+</head>
+
+<body>
+
+  <div class="head-bar">
+    <div class="logo"><img src="./assets/images/logo.svg" alt="Browser Extensions Manager"></div>
+    <div class="light-mode" onclick="mode()"><img src="./assets/images/icon-sun.svg" alt="Light Mode"></div>
+  </div>
+
+
+  <div class="side-bar">
+    <h1>Extensions List</h1>
+    <div class="buttons">
+      <button class="btn" onclick="changecolor(this)" id="all-btn">All</button>
+      <button class="btn" onclick="changecolor(this)" id="enabled-btn">Active</button>
+      <button class="btn" onclick="changecolor(this)" id="disabled-btn">Inactive</button>
+    </div>
+  </div>
+  <div class="content">
+    <div class="card" id="card1">
+
+      <div class="head">
+        <div class="icon"><img src="assets/images/logo-devlens.svg" alt="Extension Icon"></div>
+        
+          <div class="text">
+            <h3>DevLens</h3>
+            <p>
+              Quickly inspect page layouts and visualize element boundaries.
+            </p>
+          </div>
+
+        </div>
+      <div class="under">
+        <button class="btn2" onclick="removebtn(this)">Remove</button>
+        <label class="toggle">
+          <input type="checkbox" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+    </div>
+
+    <div class="card" id="card2">
+    
+      <div class="head">
+        <div class="icon"><img src="assets/images/logo-viewport-buddy.svg" alt="Extension Icon"></div>
+    
+        <div class="text">
+          <h3>DevLens</h3>
+          <p>
+            Quickly inspect page layouts and visualize element boundaries.
+          </p>
+        </div>
+    
+      </div>
+      <div class="under">
+        <button class="btn2" onclick="removebtn(this)">Remove</button>
+        <label class="toggle">
+          <input type="checkbox">
+          <span class="slider"></span>
+        </label>
+      </div>
+    
+    </div>
+    <div class="card" id="card3">
+    
+      <div class="head">
+        <div class="icon"><img src="assets/images/logo-tab-master-pro.svg" alt="Extension Icon"></div>
+    
+        <div class="text">
+          <h3>DevLens</h3>
+          <p>
+            Quickly inspect page layouts and visualize element boundaries.
+          </p>
+        </div>
+    
+      </div>
+      <div class="under">
+        <button class="btn2" onclick="removebtn(this)">Remove</button>
+        <label class="toggle">
+          <input type="checkbox" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    
+    </div>
+    <div class="card" id="card4">
+    
+      <div class="head">
+        <div class="icon"><img src="assets/images/logo-style-spy.svg" alt="Extension Icon"></div>
+    
+        <div class="text">
+          <h3>DevLens</h3>
+          <p>
+            Quickly inspect page layouts and visualize element boundaries.
+          </p>
+        </div>
+    
+      </div>
+      <div class="under">
+        <button class="btn2" onclick="removebtn(this)">Remove</button>
+        <label class="toggle">
+          <input type="checkbox" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    
+    </div>
+    <div class="card" id="card5">
+    
+      <div class="head">
+        <div class="icon"><img src="assets/images/logo-speed-boost.svg" alt="Extension Icon"></div>
+    
+        <div class="text">
+          <h3>DevLens</h3>
+          <p>
+            Quickly inspect page layouts and visualize element boundaries.
+          </p>
+        </div>
+    
+      </div>
+      <div class="under">
+        <button class="btn2" onclick="removebtn(this)">Remove</button>
+        <label class="toggle">
+          <input type="checkbox" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    
+    </div>
+    <div class="card" id="card6">
+    
+      <div class="head">
+        <div class="icon"><img src="assets/images/logo-link-checker.svg" alt="Extension Icon"></div>
+    
+        <div class="text">
+          <h3>DevLens</h3>
+          <p>
+            Quickly inspect page layouts and visualize element boundaries.
+          </p>
+        </div>
+    
+      </div>
+      <div class="under">
+        <button class="btn2" onclick="removebtn(this)">Remove</button>
+        <label class="toggle">
+          <input type="checkbox">
+          <span class="slider"></span>
+        </label>
+      </div>
+    
+    </div>
+    <div class="card" id="card7">
+    
+      <div class="head">
+        <div class="icon"><img src="assets/images/logo-json-wizard.svg" alt="Extension Icon"></div>
+    
+        <div class="text">
+          <h3>DevLens</h3>
+          <p>
+            Quickly inspect page layouts and visualize element boundaries.
+          </p>
+        </div>
+    
+      </div>
+      <div class="under">
+        <button class="btn2" onclick="removebtn(this)">Remove</button>
+        <label class="toggle">
+          <input type="checkbox" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    
+    </div>
+    <div class="card" id="card8">
+    
+      <div class="head">
+        <div class="icon"><img src="assets/images/logo-grid-guides.svg" alt="Extension Icon"></div>
+    
+        <div class="text">
+          <h3>DevLens</h3>
+          <p>
+            Quickly inspect page layouts and visualize element boundaries.
+          </p>
+        </div>
+    
+      </div>
+      <div class="under">
+        <button class="btn2" onclick="removebtn(this)">Remove</button>
+        <label class="toggle">
+          <input type="checkbox">
+          <span class="slider"></span>
+        </label>
+      </div>
+    
+    </div>
+    <div class="card" id="card9">
+    
+      <div class="head">
+        <div class="icon"><img src="assets/images/logo-dom-snapshot.svg" alt="Extension Icon"></div>
+    
+        <div class="text">
+          <h3>DevLens</h3>
+          <p>
+            Quickly inspect page layouts and visualize element boundaries.
+          </p>
+        </div>
+    
+      </div>
+      <div class="under">
+        <button class="btn2" onclick="removebtn(this)">Remove</button>
+        <label class="toggle">
+          <input type="checkbox"checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    
+    </div>
+    <div class="card" id="card10">
+    
+      <div class="head">
+        <div class="icon"><img src="assets/images/logo-console-plus.svg" alt="Extension Icon"></div>
+    
+        <div class="text">
+          <h3>DevLens</h3>
+          <p>
+            Quickly inspect page layouts and visualize element boundaries.
+          </p>
+        </div>
+    
+      </div>
+      <div class="under">
+        <button class="btn2" onclick="removebtn(this)">Remove</button>
+        <label class="toggle">
+          <input type="checkbox" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    
+    </div>
+    <div class="card" id="card11">
+    
+      <div class="head">
+        <div class="icon"><img src="assets/images/logo-json-wizard.svg" alt="Extension Icon"></div>
+    
+        <div class="text">
+          <h3>DevLens</h3>
+          <p>
+            Quickly inspect page layouts and visualize element boundaries.
+          </p>
+        </div>
+    
+      </div>
+      <div class="under">
+        <button class="btn2" onclick="removebtn(this)">Remove</button>
+        <label class="toggle">
+          <input type="checkbox" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+    
+    </div>
+    <div class="card" id="card12">
+    
+      <div class="head">
+        <div class="icon"><img src="assets/images/logo-palette-picker.svg" alt="Extension Icon"></div>
+    
+        <div class="text">
+          <h3>DevLens</h3>
+          <p>
+            Quickly inspect page layouts and visualize element boundaries.
+          </p>
+        </div>
+    
+      </div>
+      <div class="under">
+        <button class="btn2" onclick="removebtn(this)">Remove</button>
+        <label class="toggle">
+          <input type="checkbox">
+          <span class="slider"></span>
+        </label>
+      </div>
+    
+    </div>
+    
+
+  </div>
+
+
+
+  <script src="main.js"></script>
+
+</body>
+
+</html>
