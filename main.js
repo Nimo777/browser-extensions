@@ -24,9 +24,11 @@ function changecolor(element){
         if(isDarkMode){
             activeElement.style.backgroundColor = "#334155";
             activeElement.style.color = "#f8fafc";
+            activeElement.style.border = "";
         } else {
             activeElement.style.backgroundColor = "#f1f5f9";
             activeElement.style.color = "#475569";
+            activeElement.style.border = "";
         }
     }
 
@@ -37,6 +39,8 @@ function changecolor(element){
     activeElement = element;
 }
 function removebtn(element){
+    const card = element.closest('.card');
+    rmbtn(card);
     if(rmactiveElement === element)
     {
         if(isDarkMode){
@@ -53,11 +57,12 @@ function removebtn(element){
     rmactiveElement=null;
     return;
     }
-    element.style.backgroundColor =" hsl(3, 86%, 64%)";
-    element.style.border= "  1px solid hsl(226, 11%, 37%)";
-    element.style.color= "black";
+}
 
-    rmactiveElement=element;
+function rmbtn(card){
+    
+    card.style.display = "none";
+
 }
 
 
@@ -92,14 +97,14 @@ function mode(element) {
         buttons.forEach(btn => {
             btn.style.backgroundColor = "#f1f5f9";
             btn.style.color = "#475569";
-            btn.style.borderColor = "#e2e8f0";
+            // btn.style.borderColor = "#e2e8f0";
 
         });
         
         removebutton.forEach(btn => {
             btn.style.backgroundColor = "#f1f5f9";
             btn.style.color = "#475569";
-            btn.style.borderColor = "#e2e8f0";
+            // btn.style.borderColor = "#e2e8f0";
         });
         isDarkMode = false;
     } else {
@@ -122,7 +127,7 @@ function mode(element) {
         buttons.forEach(btn => {
             btn.style.backgroundColor = "#334155";
             btn.style.color = "#f8fafc";
-            btn.style.borderColor = "hsl(226, 11%, 37%)";
+            // btn.style.borderColor = "hsl(226, 11%, 37%)";
         });
 
         removebutton.forEach(btn => {
